@@ -4,7 +4,7 @@ For the ECE 387 midterm report, I created a calculator for rolling skipping. I c
 ![Midterm Diagram](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/Midterm%20Diagram.PNG)
 ![Midterm Diagram 2](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/ECE%20387%20mideterm%20diagram.jpg)
 After it I used Arduino code so that they could work together. And the code is as follows.
-
+[https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/LCD_Represent.ino](Midterm Project Code)
 Works Cited:
 https://www.youtube.com/watch?v=Mr9FQKcrGpA&t=204s
 https://www.youtube.com/watch?v=feq9sj1AG_I&t=62s
