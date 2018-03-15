@@ -11,7 +11,7 @@ By the way, the push button in the circuit and the "Serial print" in the Arduino
 
 After it, I would like to introduce the Roadblocks and problems during my process.
 
-Works Cited:
+References:
 https://www.youtube.com/watch?v=Mr9FQKcrGpA&t=204s
 https://www.youtube.com/watch?v=feq9sj1AG_I&t=62s                                     
 http://www.waveshare.net/study/article-21-1.html
