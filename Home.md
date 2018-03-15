@@ -4,7 +4,9 @@ For the ECE 387 midterm report, I created a calculator for rolling skipping. I c
 ![Midterm Diagram](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/Midterm%20Diagram.PNG)
 ![Midterm Diagram 2](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/ECE%20387%20mideterm%20diagram.jpg)
 After it I used Arduino code so that they could work together. And the code is as follows.
+
 [https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/LCD_Represent.ino](Midterm Project Code)
+
 By the way, the push button in the circuit and the "Serial print" in the Arduino code are for debugging the tilt sensor and the outputs.
 
 After it, I would like to introduce the Roadblocks and problems during my process.
