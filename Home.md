@@ -1,7 +1,7 @@
 # Midterm Report
 ECE 387 C Fengwei Yu
 For the ECE 387 midterm report, I created a calculator for rolling skipping. I created the diagram as follows with the assistance from Youtube's study guide. The circuits includes one Arduino Uno, one LCD screen, one trim pot and a tilt sensor.
-![midterm project diagram](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/midterm%20diagram.PNG)
+![Midterm Diagram](https://github.com/HarryFengwei/Rolling-Skipper-Calculator/blob/master/Midterm%20Diagram.PNG)
 After it I used Arduino code so that they could work together. And the code is as follows.
 
 Works Cited:
